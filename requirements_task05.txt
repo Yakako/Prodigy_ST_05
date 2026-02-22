@@ -1,0 +1,23 @@
+# ─────────────────────────────────────────────────────────────
+#  PRODIGY INFOTECH — Task-05: Checkout Automation Suite
+#  Python Dependencies
+# ─────────────────────────────────────────────────────────────
+
+# Playwright — modern browser automation (replaces Selenium for speed)
+playwright>=1.40.0
+pytest-playwright>=0.4.3
+
+# Test runner
+pytest>=7.4.0
+
+# HTML report generation
+pytest-html>=4.0.0
+
+# Parallel test execution
+pytest-xdist>=3.3.1
+
+# Retry flaky tests
+pytest-rerunfailures>=12.0
+
+# Timeout support
+pytest-timeout>=2.2.0
